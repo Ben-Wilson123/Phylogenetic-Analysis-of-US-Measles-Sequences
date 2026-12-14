@@ -1,0 +1,10 @@
+# MMR
+input/mmr_data_us_counties_v2.csv
+
+# R temporary and session files
+.Rhistory
+.RData
+Rplots.pdf
+
+# macOS
+.DS_Store
